@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import aboutImg from './assets/pexels-taiyesalawu-36453194.jpg'
+import aboutImg from './assets/pexels-wesley-novais-2150620479-35285560.jpg'
 
 const ArcLogo = ({ width = 64, height = 32, color = "white" }) => (
   <svg width={width} height={height} viewBox="500 300 920 480" xmlns="http://www.w3.org/2000/svg">
